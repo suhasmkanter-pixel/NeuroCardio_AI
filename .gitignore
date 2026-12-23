@@ -1,0 +1,14 @@
+/brain_tumor_images
+/Testing 
+/Training
+/ipynb_checkpoints
+/cnn_model/*.h5
+/cnn_model/*.keras
+/newpythonenvironment
+/*.h5
+/*.keras
+/heart_data
+/ecg_model
+/cnn_model
+
+/frontend/aihealthcare/node_modules
