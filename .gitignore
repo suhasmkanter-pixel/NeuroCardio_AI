@@ -9,6 +9,7 @@
 /*.keras
 /heart_data
 /ecg_model
-/cnn_model
-
+/cnn_model/*
+/cnn_model/*.h5
+/cnn_model/*.keras
 /frontend/aihealthcare/node_modules
